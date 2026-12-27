@@ -3,4 +3,4 @@
 A floating  Island circle for any corner of your Android screen—music controls and notifications and more 
 
 ![image
-alt](https://github.com/AbhayALSOO/CornerIsland/blob/main/Three%20phones.pdf)
+alt](https://github.com/AbhayALSOO/CornerIsland/blob/main/3-three-phones.png)
