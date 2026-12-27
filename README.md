@@ -7,3 +7,6 @@ alt](https://github.com/AbhayALSOO/CornerIsland/blob/main/3-three-phones.png)
 
 ![image
 alt](https://github.com/AbhayALSOO/CornerIsland/blob/main/4-features.png)
+
+![image
+alt](https://github.com/AbhayALSOO/CornerIsland/blob/main/5-setup-guide.png)
